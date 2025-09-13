@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome Love</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: opacity 1s ease;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .heart {
+      width: 100px;
+      height: 100px;
+      position: relative;
+      background-color: red;
+      transform: scale(1);
+      animation: beat 1s infinite;
+      cursor: pointer;
+      rotate: 45deg;
+    }
+
+    .heart::before{
+      content: "";
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      background: red;
+      border-radius: 50%;
+      transform: translate(-50%, 0);
+    }
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      background: red;
+      border-radius: 50%;
+      transform: translate(0, -50%);
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    .fade-out {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    h2 {
+      position: absolute;
+      bottom: 40px;
+      color: #555;
+    }
+
+
+
+  </style>
+</head>
+<body>
+  <div class="heart-wrapper" onclick="fadeAndGo()">
+  <div class="heart"></div>
+</div>
+
+  <h2>Click the heart to begin our story ❤️</h2>
+
+  <script>
+    function fadeAndGo() {
+      document.body.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = "random.html"; // <-- your actual timeline page
+      }, 1000); // match with CSS transition duration
+    }
+  </script>
+</body>
+</html>

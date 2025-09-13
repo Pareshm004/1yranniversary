@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Love Timeline</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ff9a8d;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .header-text {
+      text-align: center;
+      padding: 20px;
+      font-size: 28px;
+      color: #5c4b8a;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .timeline {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 80px;
+      padding: 80px 40px;
+      position: relative;
+    }
+
+    .branch-row {
+      position: absolute;
+      height: 8px;
+      background-color: #cdb2ab;
+      width: 100%;
+      z-index: 0;
+    }
+
+    .moment {
+      position: relative;
+      width: fit-content;
+      margin: 40px;
+    }
+
+    .moment img {
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      background-color: #dab0c2;
+    }
+
+    .moment img.swinging {
+      transform-origin: top center;
+      animation: swing 3s ease-in-out infinite alternate;
+      
+    }
+    .moment video {
+      border-radius: 15px;
+      box-shadow: 0 4px 4px rgba(0,0,0,0.2);
+      border-color: beige;
+    }
+
+    .moment video.swinging {
+      transform-origin: top center;
+      animation: swing 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes swing {
+      0%   { transform: rotate(2deg); }
+      50%  { transform: rotate(-2deg); }
+      100% { transform: rotate(2deg); }
+    }
+
+    .moment-pic, .moment-pic2, .moment-pic3, .moment-pic4, .moment-pic5, .moment-pic6, .moment-pic7, .moment-pic8 {
+      position: relative;
+      z-index: 2;
+      margin-top: 100px;
+      background-color: #fbc2b5;
+    }
+
+    .moment-pic  { width: 150px; height: 150px; }
+    .moment-pic2 { width: 120px; height: 150px; }
+    .moment-pic3 { width: 100px; height: 150px; }
+    .moment-pic4, .moment-pic5, .moment-pic6{ width: 150px; height: 150px; }
+    .moment-pic7 { width: 550px; height: 550px; }
+    .moment-pic8 { width: 550px; height: 550px; }
+
+    .animal {
+      width: 80px;
+      height: 80px;
+      position: absolute;
+      z-index: 1;
+      top: 100px;
+    }
+
+    .rabbit { left: -75px; }
+    .cat { right: -70px; }
+
+    .hanger {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 3;
+    }
+
+    .clip {
+      width: 10px;
+      height: 10px;
+      background-color: #f9e4e4;
+      border-radius: 50%;
+      margin-bottom: 2px;
+    }
+
+    .line {
+      width: 2px;
+      height: 88px;
+      background-color: #eab9c8;
+    }
+    .moment {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.moment.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+  </style>
+</head>
+<body>
+  <div class="header-text">
+    <p><u>This is the story of US — our love captured in moments.</u> ❤️</p>
+    <p>
+Hi puchu, ever since i saw you one year back in that HIS216 class, i madly wanted to love you and make you feel special. I hope i made you feel special for the first year of our relationship, and I promise that i will continue to make you feel special for the rest of our lives.❤️❤️❤️❤️
+
+
+
+
+
+    </p>
+  </div>
+
+  <div class="timeline">
+    <!-- Branch rows (horizontal red lines) -->
+    <div class="branch-row" style="top: 120px;"></div>
+    <div class="branch-row" style="top: 535px;"></div> <!-- Add more if needed -->
+    <div class="branch-row" style="top: 1347px;"></div>
+    <div class="branch-row" style="top: 2300px;"></div>
+
+    <!-- Row 1 -->
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <img src="images/Screenshot 2024-12-03 150413.png" alt="Moment 1" class="moment-pic swinging" />
+      <img src="images/200w.gif" alt="Rabbit" class="animal rabbit" />
+      <img src="images/output-onlinegiftools.gif" alt="Cat" class="animal cat" />
+    </div>
+
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <img src="images/eating.jpg" alt="Moment 2" class="moment-pic2 swinging" />
+      <img src="images/output-onlinegiftools (1).gif" alt="Rabbit" class="animal rabbit" />
+      <img src="images/cat-meme-cat-eat.gif" alt="Cat" class="animal cat" />
+    </div>
+
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <img src="images/sleeping.jpg" alt="Moment 3" class="moment-pic3 swinging" />
+      <img src="images/ale.gif" alt="Rabbit" class="animal rabbit" />
+      <img src="images/cat-yawn.webp" alt="Cat" class="animal cat" />
+    </div>
+
+    <!-- Row 2 -->
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <img src="images/1.png" alt="Moment 4" class="moment-pic4 swinging" />
+      <img src="images/peach-shy.webp" alt="Rabbit" class="animal rabbit" />
+      <img src="images/cat-blush.webp" alt="Cat" class="animal cat" />
+    </div>
+
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <img src="images/2.png" alt="Moment 5" class="moment-pic5 swinging" />
+      <img src="images/peach-shy.webp" alt="Rabbit" class="animal rabbit" />
+      <img src="images/cat-blush.webp" alt="Cat" class="animal cat" />
+    </div>
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <img src="images/3.png" alt="Moment 6" class="moment-pic7 swinging" />
+      <img src="images/peach-shy.webp" alt="Rabbit" class="animal rabbit" />
+      <img src="images/cat-blush.webp" alt="Cat" class="animal cat" />
+    </div>
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <video class="moment-pic8 swinging" autoplay loop muted playsinline>
+        <source src="images/us1.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="moment">
+      <div class="hanger"><div class="clip"></div><div class="line"></div></div>
+      <video class="moment-pic8 swinging" autoplay loop muted playsinline>
+        <source src="images/us2.mp4" type="video/mp4">
+      </video>
+      <img src="images/peach-shy.webp" alt="Rabbit" class="animal rabbit" />
+      <img src="images/cat-blush.webp" alt="Cat" class="animal cat" />
+    </div>
+  </div>
+  <div class="header-text">
+    <p> And you my precious pingu, have me who will take care of you forever ❤️</p>
+    <p> I will always be there for you, just like a safety net babygirl ❤️</p>
+  </div>
+</body>
+<script type="text/javascript">
+  var response = confirm("Do you love Paresh Malviya?");
+  if (response) {
+    alert("Yay! You said YES 💖");
+  } else {
+    // Redirects to another webpage if user clicks "Cancel"
+    window.location.href = "https://www.canva.com/design/DAGpZSX0_Yk/aSD9UW-6C8EjvX1Jv0EyPw/edit?ui=eyJBIjp7fX0"; // ← Replace this with your desired URL or page
+  }
+  const moments = document.querySelectorAll('.moment');
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target); // Remove this line if you want the animation to repeat on scroll
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  moments.forEach(moment => observer.observe(moment));
+</script>
+
+</html>
